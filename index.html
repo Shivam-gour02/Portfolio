@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="A responsive personal portfolio showcasing projects, skills, and contact information.">
+	<title>Shivam Gour | Portfolio</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/responsive.css">
+	<link rel="stylesheet" href="css/darkmode.css">
+</head>
+<body>
+	<div class="page-shell">
+		<header class="topbar">
+			<a class="brand" href="index.html" aria-label="Shivam Gour home">SG</a>
+			<button class="theme-toggle" type="button" aria-label="Toggle color theme" data-theme-toggle>
+				<span class="theme-toggle__track" aria-hidden="true"></span>
+				<span class="theme-toggle__label">Theme</span>
+			</button>
+			<nav class="nav" aria-label="Primary">
+				<a href="index.html" aria-current="page">Home</a>
+				<a href="about.html">About</a>
+				<a href="projects.html">Projects</a>
+				<a href="contact.html">Contact</a>
+			</nav>
+		</header>
+
+		<main class="layout-grid">
+			<section class="hero panel panel--hero">
+				<div class="hero__content">
+					<p class="eyebrow">Frontend Developer Portfolio</p>
+					<h1>Building polished digital experiences with responsive systems and thoughtful UI.</h1>
+					<p class="hero__text">A semantic, mobile-first portfolio designed for internship evaluations, with modern CSS architecture, layered gradients, and reusable components.</p>
+					<div class="hero__actions">
+						<a class="button button--primary" href="projects.html">View Projects</a>
+						<a class="button button--secondary" href="contact.html">Contact Me</a>
+					</div>
+				</div>
+				<aside class="hero__visual" aria-label="Profile highlight">
+					<figure class="profile-card">
+						<img class="profile-card__image" src="images/profile.jpeg" alt="Profile portrait of Shivam Gour">
+						<figcaption class="profile-card__caption">
+							<strong>Shivam Gour</strong>
+							<span>Frontend developer focused on responsive UI and polished presentation.</span>
+						</figcaption>
+					</figure>
+					<div class="profile-facts" aria-label="Highlights">
+						<div class="profile-fact">Grid-based layouts</div>
+						<div class="profile-fact">Light / dark theme</div>
+						<div class="profile-fact">Mobile-first build</div>
+						<div class="profile-fact">Internship ready</div>
+					</div>
+				</aside>
+			</section>
+
+			<section class="panel features">
+				<div class="section-heading">
+					<p class="eyebrow">Core strengths</p>
+					<h2>Advanced CSS3 architecture</h2>
+				</div>
+				<div class="feature-grid">
+					<article class="feature-card">
+						<h3>CSS Grid layout</h3>
+						<p>Complex page sections are arranged with grid tracks that adapt cleanly across breakpoints.</p>
+					</article>
+					<article class="feature-card">
+						<h3>Flexbox components</h3>
+						<p>Buttons, cards, nav links, and stats use Flexbox for precise alignment and spacing.</p>
+					</article>
+					<article class="feature-card">
+						<h3>Theme variables</h3>
+						<p>Custom properties power a polished light/dark experience with consistent color control.</p>
+					</article>
+				</div>
+			</section>
+
+			<section class="panel experience">
+				<div class="section-heading">
+					<p class="eyebrow">Experience snapshot</p>
+					<h2>Designed for internship review</h2>
+				</div>
+				<div class="timeline">
+					<article class="timeline-item">
+						<span class="timeline-item__marker"></span>
+						<div>
+							<h3>Semantic structure</h3>
+							<p>Accessible landmarks and headings keep the site easy to scan and navigate.</p>
+						</div>
+					</article>
+					<article class="timeline-item">
+						<span class="timeline-item__marker"></span>
+						<div>
+							<h3>Responsive behavior</h3>
+							<p>Mobile-first breakpoints reflow content into single-column, dual-column, and wide layouts.</p>
+						</div>
+					</article>
+					<article class="timeline-item">
+						<span class="timeline-item__marker"></span>
+						<div>
+							<h3>Visual polish</h3>
+							<p>Layered gradients, glass panels, and subtle motion create a modern presentation.</p>
+						</div>
+					</article>
+				</div>
+			</section>
+
+			<section class="panel">
+				<div class="section-heading">
+					<p class="eyebrow">Featured projects</p>
+					<h2>Selected app concepts</h2>
+				</div>
+				<div class="project-grid">
+					<article class="project-card project-card--featured">
+						<img class="project-card__media" src="images/Project 1.png" alt="MedConnect healthcare landing page mockup">
+						<div class="project-card__content">
+							<span class="project-card__tag">MedConnect</span>
+							<h3>Healthcare booking platform</h3>
+							<p>A clean doctor-finding experience with a bold hero, statistics row, and specialty browsing section.</p>
+							<div class="project-card__meta">
+								<span class="project-chip">Responsive UI</span>
+								<span class="project-chip">Hero layout</span>
+								<span class="project-chip">Service booking</span>
+							</div>
+						</div>
+					</article>
+					<article class="project-card project-card--dark">
+						<span class="project-card__tag">BusTrack Bharat</span>
+						<h3>Real-time GPS dashboard</h3>
+						<p>A dark operations interface showing live bus routes, status cards, metrics, and alert-driven monitoring.</p>
+						<div class="project-card__stats" aria-label="Project highlights">
+							<div class="project-card__stat"><strong>Live</strong><span>Route map</span></div>
+							<div class="project-card__stat"><strong>4 buses</strong><span>Fleet view</span></div>
+							<div class="project-card__stat"><strong>95%</strong><span>AI confidence</span></div>
+						</div>
+					</article>
+				</div>
+			</section>
+		</main>
+	</div>
+
+	<script src="js/script.js"></script>
+</body>
+</html>
